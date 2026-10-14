@@ -36,7 +36,7 @@ const contactDetails = [
     label: "Address",
     value: "Madonna House Annex, Westlands, Nairobi",
   },
-  { icon: "fas fa-phone-alt", label: "Phone", value: "0108517504" },
+  { icon: "fas fa-phone-alt", label: "Phone", value: "0708375334" },
   { icon: "fas fa-envelope", label: "Email", value: "info@tenderplug.com" },
   {
     icon: "fas fa-clock",
