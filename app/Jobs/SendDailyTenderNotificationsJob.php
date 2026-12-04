@@ -39,7 +39,7 @@ class SendDailyTenderNotificationsJob implements ShouldQueue
         ])
         ->where(function ($query) {
             $query->whereNull('last_notified_at')
-                  ->orWhere('last_notified_at', '<', Carbon::now()->subHours(8));
+                  ->orWhere('last_notified_at', '<', Carbon::now()->subDays(4));
         })
         ->where('closing_date_and_time', '>', Carbon::now())
         ->orderBy('created_at', 'desc')
